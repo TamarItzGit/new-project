@@ -1,0 +1,34 @@
+
+@media screen and (min-width: 200px) {
+    .warpper{
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-auto-rows: 30% 30% 30% 30% 30% 30% 30% 30% 30% 30%;
+    }  
+}
+@media screen and (min-width: 400px) {
+    .warpper{
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        grid-auto-rows: 30% 30% 30% 30% 30% 30% ;
+    }  
+}
+@media screen and (min-width: 600px) {
+    .warpper{
+        display: grid;
+        grid-template-columns: 25% 25% 25% 25%;
+        grid-auto-rows: 30% 30% 30% 30% 30% ;
+    }  
+}
+@media screen and (min-width: 800px) {
+    .warpper{
+        display: grid;
+        grid-template-columns: 20% 20% 20% 20% 20%;
+        grid-auto-rows: 30% 30% 30% 30%;
+    }  
+}
+.warpper >img:nth-child(1){
+    grid-column-start: 1;
+    grid-column-end: 3;
+
+}
